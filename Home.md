@@ -12,7 +12,7 @@
   - [USING SCOPE](https://soql-lib.vercel.app/examples/scope)
   - [WHERE](https://soql-lib.vercel.app/examples/where)
   - [GROUP BY](https://soql-lib.vercel.app/examples/group-by)
-  - [ORDER BY](https://soql-lib.vercel.app/examples/order-by)\
+  - [ORDER BY](https://soql-lib.vercel.app/examples/order-by)
   - [LIMIT](https://soql-lib.vercel.app/examples/limit)
   - [OFFSET](https://soql-lib.vercel.app/examples/offset)
 - [Advanced](https://soql-lib.vercel.app/advanced-usage/fls)
