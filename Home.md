@@ -1,4 +1,4 @@
-# SOQL Lib Table of Content
+# Table of Content
 
 - [API](https://soql-lib.vercel.app/api/soql)
   - [SOQL](https://soql-lib.vercel.app/api/soql)
